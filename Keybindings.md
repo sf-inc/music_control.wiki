@@ -18,11 +18,11 @@ Play the previous song if possible, replay the same event otherwise.
 ## Update volume
 
 ### Volume up
-Increase music category volume of X percents *(set in the config)*.  
+Increase the **music** sound category volume of X percents *(set in the config)*.  
 **Default:** UP ARROW key
 
 ### Volume down
-Decrease music category volume of X percents *(set in the config)*.  
+Decrease the **music** sound category volume of X percents *(set in the config)*.  
 **Default:** DOWN ARROW key
 
 ## Pause/resume music
@@ -32,12 +32,12 @@ Pause or resume music if one is playing, otherwise it prevents music from playin
 ## Change music category
 
 ### Next music category
-Change to the next music category and play a music from this category.  
+Change to the next [music category](Music-Category) and play a music from this category.  
 **Default:** PAGE UP/DOWN keys
 
 
 ### Previous music category
-Change to the previous music category and play a music from this category.  
+Change to the previous [music category](Music-Category) and play a music from this category.  
 **Default:** PAGE UP/DOWN keys
 
 ## Display music
