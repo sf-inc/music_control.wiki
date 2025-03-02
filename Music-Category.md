@@ -1,22 +1,26 @@
 ## What is it?
 
-The music category is a concept added by this mod. This category updates the way music is chosen.  
+**Music Categories** are a concept added by this mod. The category updates the way music is chosen.  
 There are three categories by default, but others can be added automatically when detecting mods
 or resource packs adding music.
 
+⚠️ Not to confuse with [Sound Categories](https://minecraft.wiki/w/Sound#Categories)!  
+Sound categories match the ones displayed in the Vanilla music config, in order to change volume from each type of sounds.  
+In this mod, we always refer to the **Music** sound category.
+
 ### Default
-The "default" category doesn't change the way music is chosen.  
+The "_default_" category doesn't change the way music is chosen.  
 It uses the vanilla system of Sound Events, to which this mod add events.
 
 ### All
-The "all" category allows you to play any music from the game, including music from mods or resource packs.  
+The "_all_" category allows you to play any music from the game, including music from mods or resource packs.  
 They all have the same chance to be played.
 
 ### Disc
-The "disc" category allows you to play every music disc from the game, including music discs from mods.
+The "_disc_" category allows you to play every music disc from the game, including music discs from mods.
 
 ### Others
-For each mod adding music, a category will be added to allow you to play every music added by a mod.  
+For each mod adding music, a category will be added to allow you to play every music added by the mod.  
 For each resource pack adding music, one or more categories will be added to allow you to play every music added by it.
 If the resource pack adds music in several namespaces, a category will be added for each namespace adding music.
 
